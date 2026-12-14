@@ -84,10 +84,10 @@ Values like these, and plain placeholders (`your_api_key_here`, `<KEY>`), are
 never flagged. To accept a line on purpose, add a `// corelink-scan:allow`
 comment to it.
 
-## Also scan the rest of the code
+## More free checks
 
-[CoreLink secret scan](https://github.com/marketplace/actions/corelink-secret-scan)
-checks every line a pull request adds, in any file, for leaked keys.
+- [CoreLink secret scan](https://github.com/marketplace/actions/corelink-secret-scan): leaked keys in any file a pull request changes.
+- [CoreLink workflow scan](https://github.com/Tech-Blend-Consulting/corelink-workflow-scan): risky GitHub Actions workflows, such as write-all tokens, `pull_request_target` checkouts, script injection and unpinned actions.
 
 ## Every agent, every key
 

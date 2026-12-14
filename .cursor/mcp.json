@@ -3,7 +3,12 @@
     "brave-search": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-brave-search"],
-      "env": { "BRAVE_API_KEY": "${env:BRAVE_API_KEY}" }
+      "env": { "BRAVE_API_KEY": "BSAw74ucJYI5n3gIFJa0IgJZbEvXBAq" }
+    },
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres",
+               "postgresql://analytics:vrRu4Yg4IqKWVEqW@db.prod.example-corp.net:5432/analytics"]
     }
   }
 }

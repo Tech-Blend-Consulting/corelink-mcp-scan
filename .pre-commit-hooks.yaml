@@ -1,0 +1,7 @@
+- id: corelink-mcp-scan
+  name: CoreLink MCP scan
+  description: Block commits that hardcode API keys in MCP config files.
+  entry: mcp_scan.py
+  language: script
+  files: '(^|/)(\.mcp\.json|mcp\.json|mcp_config\.json|claude_desktop_config\.json|settings\.json)$'
+  stages: [pre-commit]

@@ -1,5 +1,10 @@
 # CoreLink MCP scan
 
+[![Marketplace](https://img.shields.io/badge/Marketplace-CoreLink%20MCP%20scan-blue?logo=github)](https://github.com/marketplace/actions/corelink-mcp-scan)
+[![Release](https://img.shields.io/github/v/release/Tech-Blend-Consulting/corelink-mcp-scan)](https://github.com/Tech-Blend-Consulting/corelink-mcp-scan/releases)
+[![Stars](https://img.shields.io/github/stars/Tech-Blend-Consulting/corelink-mcp-scan?style=social)](https://github.com/Tech-Blend-Consulting/corelink-mcp-scan/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Finds API keys and passwords typed straight into the MCP config files that AI
 coding agents read, before they reach your main branch.
 
@@ -96,6 +101,14 @@ Agents run with the keys you give them, and those keys rarely expire.
 finds every key and service account your agents and repositories use, checks
 which are still live, and replaces long-lived keys with short-lived ones.
 [Start a free trial](https://usecorelink.com/create-account?trial=1&utm_source=github&utm_medium=mcp-scan-readme).
+
+## Useful?
+
+If this caught something for you, star the repository so other teams can find it, and [open an issue](https://github.com/Tech-Blend-Consulting/corelink-mcp-scan/issues) with anything it missed or flagged wrongly. Using it in a public repository? Add the badge to your README:
+
+```markdown
+[![Scanned by CoreLink MCP scan](https://img.shields.io/badge/scanned%20by-CoreLink%20MCP%20scan-blue)](https://github.com/marketplace/actions/corelink-mcp-scan)
+```
 
 ## License
 

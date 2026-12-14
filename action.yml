@@ -4,7 +4,7 @@ author: 'Tech Blend Consulting'
 
 branding:
   icon: 'cpu'
-  color: 'blue'
+  color: 'purple'
 
 inputs:
   fail-on:

@@ -93,6 +93,7 @@ comment to it.
 
 - [CoreLink secret scan](https://github.com/marketplace/actions/corelink-secret-scan): leaked keys in any file a pull request changes.
 - [CoreLink workflow scan](https://github.com/marketplace/actions/corelink-workflow-scan): risky GitHub Actions workflows, such as write-all tokens, `pull_request_target` checkouts, script injection and unpinned actions.
+- [CoreLink crypto scan](https://github.com/marketplace/actions/corelink-crypto-scan): weak crypto, plus a post-quantum inventory of RSA and ECC and a CBOM.
 
 ## Every agent, every key
 
